@@ -1,0 +1,21 @@
+node_modules/
+dist/
+logs/
+coverage/
+.env
+.env.*
+!.env.example
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python legacy artifacts (cleanup safety)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+_internal/
+

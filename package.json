@@ -1,0 +1,25 @@
+{
+  "name": "servidor-ia-node",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "ALPR service in Node.js with Hexagonal Architecture + DDD.",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/main.js",
+    "dev": "tsx src/main.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "onnxruntime-node": "^1.22.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
